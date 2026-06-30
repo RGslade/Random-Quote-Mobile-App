@@ -27,7 +27,7 @@
     "react-native-purchases-ui": "^10.0.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.0",
+    "@babel/core": "^7.29.6",
     "babel-preset-expo": "^55.0.17",
     "eslint": "^9.0.0",
     "eslint-config-expo": "~10.0.0",
